@@ -16,6 +16,9 @@ Because ReRu is pre-1.0, minor versions may include breaking changes.
 - `VINFO`, `VISMEMBER` and `VRANDMEMBER` for vector sets. `VINFO` reports only
   `quant-type`, `vector-dim`, `size` and `attributes-count`, as ReRu has no HNSW
   graph. `VRANDMEMBER` refuses an array reply over 256 MiB.
+- `INFO errorstats` counts error replies by their prefix, including errors
+  inside `EXEC` and errors sent before dispatch such as `NOAUTH`. The section
+  is part of the default report, and `CONFIG RESETSTAT` clears it (#262).
 
 ### Fixed
 
